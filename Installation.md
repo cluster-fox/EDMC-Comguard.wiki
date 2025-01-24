@@ -7,12 +7,14 @@ Download [Elite Dangerous Market Connector (EDMC)](https://github.com/EDCD/EDMar
 
 Follow the EDMarketConnector [Installation and setup instructions](https://github.com/EDCD/EDMarketConnector/wiki/Installation-&-Setup) for installation.
 
+
 ## Step 2 - Download the latest Comguard plugin
 
 Get the latest Release package
 Click this link to get the [latest EDMC-Comguard package](https://github.com/cluster-fox/EDMC-Comguard/releases/latest/download/EDMC-Comguard.zip)
 
 If you wish to manually download this file, get `EDMC-Comguard.zip` from the [EDMC-Comguard latest release](https://github.com/cluster-fox/EDMC-Comguard/releases/latest) page.
+
 
 ## Step 3 - Extract the EDMC-Comguard plugin
 
@@ -36,6 +38,7 @@ You should now delete the `EDMC-Comguard.zip` archive from the plugins folder.
 
 Restart EDMC
 
+
 ## Step 4 - Setup Your Comguard Account
 
 Go to:
@@ -47,7 +50,8 @@ You’ll need to ask your Squadron’s Leadership for the Comguard Invite key.
 
 Once you’ve input all of this and verified your email you should be able to log in.
 
-Step 5 - Activating the Comguard API
+
+## Step 5 - Activating the Comguard API
 
 Go to:
 https://comguard.app/profile

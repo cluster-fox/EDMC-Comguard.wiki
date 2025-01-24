@@ -17,9 +17,11 @@ If you wish to manually download this file, get `EDMC-Comguard.zip` from the [ED
 ## Step 3 - Extract the EDMC-Comguard plugin
 
 Launch EDMC and open Settings
+
 ![image](https://github.com/user-attachments/assets/91de89a7-1703-4f72-8651-d9c9777ea44b)
 
 Go under the plugins tab, and click on the `Open Plugins Folder`
+
 ![image](https://github.com/user-attachments/assets/e0826c64-3254-40ea-bb49-46ca6b292d03)
 
 This will open a file explorer window. Copy the `EDMC-Comguard.zip` file you downloaded at Step 2 into the `Plugins Folder`
@@ -27,6 +29,7 @@ This will open a file explorer window. Copy the `EDMC-Comguard.zip` file you dow
 Right click `EDMC-Comguard.zip` and select `Extract All`. If prompted, extract to `.../EDMarketConnector/plugins/EDMC-Comguard/`
 
 Your file and folder structure should look like this:
+
 ![image](https://github.com/user-attachments/assets/c90e2761-d21b-4fee-9733-e4f9d03a62da)
 
 You should now delete the `EDMC-Comguard.zip` archive from the plugins folder.
